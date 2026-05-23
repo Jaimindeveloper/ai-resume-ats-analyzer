@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ResumeAnalyzer.Application/1.0.0": {
+        "dependencies": {
+          "ResumeAnalyzer.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ResumeAnalyzer.Application.dll": {}
+        }
+      },
+      "ResumeAnalyzer.Domain/1.0.0": {
+        "runtime": {
+          "ResumeAnalyzer.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ResumeAnalyzer.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ResumeAnalyzer.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

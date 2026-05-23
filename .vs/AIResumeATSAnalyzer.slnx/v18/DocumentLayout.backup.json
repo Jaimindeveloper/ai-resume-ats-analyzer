@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiGateway\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiGateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiGateway\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\ApiGateway.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiGateway\\ApiGateway.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|d:\\aspdotnet_projects\\ai-resume-ats-analyzer\\resumeservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|solutionrelative:resumeservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|d:\\aspdotnet_projects\\ai-resume-ats-analyzer\\resumeservice\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|solutionrelative:resumeservice\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|d:\\aspdotnet_projects\\ai-resume-ats-analyzer\\resumeservice\\controllers\\resumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|solutionrelative:resumeservice\\controllers\\resumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|d:\\aspdotnet_projects\\ai-resume-ats-analyzer\\resumeservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|solutionrelative:resumeservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|d:\\aspdotnet_projects\\ai-resume-ats-analyzer\\resumeservice\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|solutionrelative:resumeservice\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|d:\\aspdotnet_projects\\ai-resume-ats-analyzer\\resumeservice\\configurations\\geminisettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|solutionrelative:resumeservice\\configurations\\geminisettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|d:\\aspdotnet_projects\\ai-resume-ats-analyzer\\resumeservice\\models\\resume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13CD7524-D7EF-FBA7-315C-8F7A194B195B}|ResumeService\\ResumeService.csproj|solutionrelative:resumeservice\\models\\resume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|d:\\aspdotnet_projects\\ai-resume-ats-analyzer\\authservice\\authservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\authservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\Program.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Program.cs",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\Program.cs",
+              "RelativeToolTip": "ApiGateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T11:00:07.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiGateway\\appsettings.json",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\appsettings.json",
+              "RelativeToolTip": "ApiGateway\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-23T11:00:07.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ApiGateway\\appsettings.Development.json",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\appsettings.Development.json",
+              "RelativeToolTip": "ApiGateway\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-23T11:00:06.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiGateway.http",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\ApiGateway.http",
+              "RelativeDocumentMoniker": "ApiGateway\\ApiGateway.http",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ApiGateway\\ApiGateway.http",
+              "RelativeToolTip": "ApiGateway\\ApiGateway.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-23T11:00:06.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResumeController.cs",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Controllers\\ResumeController.cs",
+              "RelativeDocumentMoniker": "ResumeService\\Controllers\\ResumeController.cs",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Controllers\\ResumeController.cs",
+              "RelativeToolTip": "ResumeService\\Controllers\\ResumeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:42:54.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GeminiService.cs",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Services\\GeminiService.cs",
+              "RelativeDocumentMoniker": "ResumeService\\Services\\GeminiService.cs",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Services\\GeminiService.cs",
+              "RelativeToolTip": "ResumeService\\Services\\GeminiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:41:22.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Program.cs",
+              "RelativeDocumentMoniker": "ResumeService\\Program.cs",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Program.cs",
+              "RelativeToolTip": "ResumeService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T09:03:41.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ResumeService\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ResumeService\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T09:02:53.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\appsettings.json",
+              "RelativeDocumentMoniker": "ResumeService\\appsettings.json",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\appsettings.json",
+              "RelativeToolTip": "ResumeService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-23T10:14:33.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GeminiSettings.cs",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Configurations\\GeminiSettings.cs",
+              "RelativeDocumentMoniker": "ResumeService\\Configurations\\GeminiSettings.cs",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Configurations\\GeminiSettings.cs",
+              "RelativeToolTip": "ResumeService\\Configurations\\GeminiSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:37:50.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Resume.cs",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Models\\Resume.cs",
+              "RelativeDocumentMoniker": "ResumeService\\Models\\Resume.cs",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\ResumeService\\Models\\Resume.cs",
+              "RelativeToolTip": "ResumeService\\Models\\Resume.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T09:00:52.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthService",
+              "DocumentMoniker": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\AuthService\\AuthService.csproj",
+              "RelativeDocumentMoniker": "AuthService\\AuthService.csproj",
+              "ToolTip": "D:\\AspDotNet_Projects\\ai-resume-ats-analyzer\\AuthService\\AuthService.csproj",
+              "RelativeToolTip": "AuthService\\AuthService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-23T08:52:29.217Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

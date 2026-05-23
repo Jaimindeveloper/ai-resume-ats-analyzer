@@ -1,0 +1,16 @@
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\bin\Debug\net10.0\ResumeAnalyzer.Application.deps.json
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\bin\Debug\net10.0\ResumeAnalyzer.Application.dll
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\bin\Debug\net10.0\ResumeAnalyzer.Application.pdb
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\bin\Debug\net10.0\ResumeAnalyzer.Domain.dll
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\bin\Debug\net10.0\ResumeAnalyzer.Domain.pdb
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\obj\Debug\net10.0\ResumeAnalyzer.Application.csproj.AssemblyReference.cache
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\obj\Debug\net10.0\ResumeAnalyzer.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\obj\Debug\net10.0\ResumeAnalyzer.Application.AssemblyInfoInputs.cache
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\obj\Debug\net10.0\ResumeAnalyzer.Application.AssemblyInfo.cs
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\obj\Debug\net10.0\ResumeAnalyzer.Application.csproj.CoreCompileInputs.cache
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\obj\Debug\net10.0\ResumeAnalyzer.Application.sourcelink.json
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\obj\Debug\net10.0\ResumeAn.A9B8CE48.Up2Date
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\obj\Debug\net10.0\ResumeAnalyzer.Application.dll
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\obj\Debug\net10.0\refint\ResumeAnalyzer.Application.dll
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\obj\Debug\net10.0\ResumeAnalyzer.Application.pdb
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Application\obj\Debug\net10.0\ref\ResumeAnalyzer.Application.dll

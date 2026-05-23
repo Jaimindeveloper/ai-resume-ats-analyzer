@@ -1,0 +1,12 @@
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\bin\Debug\net10.0\ResumeAnalyzer.Domain.deps.json
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\bin\Debug\net10.0\ResumeAnalyzer.Domain.dll
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\bin\Debug\net10.0\ResumeAnalyzer.Domain.pdb
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\obj\Debug\net10.0\ResumeAnalyzer.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\obj\Debug\net10.0\ResumeAnalyzer.Domain.AssemblyInfoInputs.cache
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\obj\Debug\net10.0\ResumeAnalyzer.Domain.AssemblyInfo.cs
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\obj\Debug\net10.0\ResumeAnalyzer.Domain.csproj.CoreCompileInputs.cache
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\obj\Debug\net10.0\ResumeAnalyzer.Domain.sourcelink.json
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\obj\Debug\net10.0\ResumeAnalyzer.Domain.dll
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\obj\Debug\net10.0\refint\ResumeAnalyzer.Domain.dll
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\obj\Debug\net10.0\ResumeAnalyzer.Domain.pdb
+D:\AspDotNet_Projects\ai-resume-ats-analyzer\backend\ResumeAnalyzer.Domain\obj\Debug\net10.0\ref\ResumeAnalyzer.Domain.dll

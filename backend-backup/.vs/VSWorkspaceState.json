@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ResumeAnalyzer.API",
+    "\\ResumeAnalyzer.API\\Controllers",
+    "\\ResumeAnalyzer.API\\Services",
+    "\\ResumeAnalyzer.Application\\DTOs",
+    "\\ResumeAnalyzer.Domain\\Entities",
+    "\\ResumeAnalyzer.Infrastructure",
+    "\\ResumeAnalyzer.Infrastructure\\AI",
+    "\\ResumeAnalyzer.Infrastructure\\Data"
+  ],
+  "SelectedNode": "\\ResumeAnalyzer.API\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}
